@@ -1,6 +1,6 @@
 # ai-in-the-loop
 
-A small automation experiment: a Claude Code cloud routine that fires five times a day and outputs a structured AI/dev intelligence brief.
+A small automation experiment: an AI cloud routine that fires five times a day and outputs a structured AI/dev intelligence brief.
 
 ## Why this exists
 
@@ -42,7 +42,7 @@ Understand the problem before automating it. The loop is short, the threshold is
 
 ## Stack
 
-- Claude Code cloud routines (Claude Opus 4.7)
+- AI cloud routines
 - Web search
 - Future: Cloudflare Workers + KV
 

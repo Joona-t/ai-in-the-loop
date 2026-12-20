@@ -1,10 +1,10 @@
 # CLAUDE.md
 
-Repo-level context for Claude Code sessions on this project.
+Repo-level context for AI sessions on this project.
 
 ## Purpose
 
-This repo holds the prompt source and supporting docs for an AI/dev intelligence brief — a Claude Code cloud routine that runs every 4 hours. The live routine is configured on Anthropic's side; this repo is the version-controlled source of truth I edit against. The README explains the project in full.
+This repo holds the prompt source and supporting docs for an AI/dev intelligence brief — an AI cloud routine that runs every 4 hours. The live routine runs on a schedule; this repo is the version-controlled source of truth I edit against. The README explains the project in full.
 
 ## How I work
 
